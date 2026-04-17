@@ -30,8 +30,6 @@ header{
     height: 95px;
 }
 
-
-
 .navbar {
     
     background: #fff8eb;
@@ -105,12 +103,10 @@ h1 {
     padding: 50px 0;
 }
 
-.h3 {
+h3 {
     font-size: 32px;
     font-weight: 700;
 }
-
-
 
 
 /* contato */
@@ -118,9 +114,7 @@ h1 {
     margin: 50px 0;
 }
 
-.titulo-contato {
-    font-size: 40px;
-}
+
 
 .row-contato {
     background: #FFF0D6;
@@ -147,7 +141,7 @@ h1 {
 
 .container-form {
     background: #FFFBF5;
-    padding: 40px;
+    padding: 30px;
     border-radius: 40px;
     color: #24201A;
 }
@@ -204,8 +198,17 @@ label {
         display: none;
     }
 
+    h1 {
+        font-size: 20px;
+    }
+
+
     .banner {
         margin-top: 64px;
+    }
+
+    h3 {
+        font-size: 24px;
     }
 
     .banner .col {
@@ -256,9 +259,10 @@ label {
         margin-top: 32px;
     }
 
-    .titulo-contato {
-        font-size: 35px;
+    h3 {
+        font-size: 24px;
     }
+    
     .contato-virtual {
         margin-top: 25px;
     }
