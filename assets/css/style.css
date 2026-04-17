@@ -31,7 +31,6 @@ header{
 }
 
 .navbar {
-    
     background: #fff8eb;
 }
 
@@ -204,6 +203,38 @@ footer .container{
     margin-bottom: 0;
 }
 
+/* botao ancoragem */
+
+.btn-voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: rgba(254, 204, 113, 0.24);; 
+    border-radius: 50%;      
+    text-decoration: none;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #ffdb99; 
+}
+
+.seta img {
+    width: 24px;
+    height: 24px;
+}
+
+.container-voltar-topo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
 
 @media (max-width: 768px) {
     header{
@@ -342,9 +373,10 @@ footer .container{
         gap: 20px;
     }
     
-
     .texto-footer p {
         font-size: 12px;
         text-align: center;
     }
+
+
 }
