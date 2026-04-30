@@ -477,3 +477,10 @@ footer .container{
 .cards-especialidades .card-especialidade:nth-child(4) {
     border-radius: 0 40px 40px 40px;
 }
+
+@media (max-width: 768px) {
+    .cards-especialidades {
+        grid-template-columns: 1fr;
+    }
+}
+
