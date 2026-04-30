@@ -380,3 +380,100 @@ footer .container{
 
 
 }
+
+/* =========================
+   ESPECIALIDADES
+========================= */
+
+#especialidades {
+    padding: 80px 0;
+    background: #FFF8EB;
+}
+
+/* TÍTULO */
+.titulo-especialidades {
+    max-width: 700px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.subtitulo-especialidades {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #7A5C2E;
+    margin-bottom: 10px;
+}
+
+.titulo-principal-especialidades {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.descricao-especialidades {
+    font-size: 16px;
+    color: #5C4520;
+}
+
+/* GRID */
+.cards-especialidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CARD BASE */
+.card-especialidade {
+    padding: 70px;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+/* TEXTO */
+.card-especialidade h4 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-especialidade p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* CORES */
+.card-especialidade.claro {
+    background: #F3E4C8;
+}
+
+.card-especialidade.medio {
+    background: #EACB8F;
+}
+
+.card-especialidade.escuro {
+    background: #E0B566;
+}
+
+/* BORDAS  */
+
+/* Card 1 */
+.cards-especialidades .card-especialidade:nth-child(1) {
+    border-radius: 40px 40px 0 40px;
+}
+
+/* Card 2 */
+.cards-especialidades .card-especialidade:nth-child(2) {
+    border-radius: 40px 40px 40px 0px;
+}
+
+/* Card 3 */
+.cards-especialidades .card-especialidade:nth-child(3) {
+    border-radius: 40px 0 40px 40px;
+}
+
+/* Card 4 */
+.cards-especialidades .card-especialidade:nth-child(4) {
+    border-radius: 0 40px 40px 40px;
+}
