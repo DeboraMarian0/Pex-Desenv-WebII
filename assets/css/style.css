@@ -581,6 +581,17 @@ footer .container {
     footer .container {
         margin-top:  40px;
     }
+    .texto-footer {
+        text-align: center;
+    }
+
+    .quebra-mobile {
+        display: block;
+       
+    }
+    .footer-espacamento {
+        margin-bottom: 16px;
+    }
 }
 
 @media (max-width: 320px) {
