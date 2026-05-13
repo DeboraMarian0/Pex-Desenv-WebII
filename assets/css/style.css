@@ -6,6 +6,7 @@
 html {
     /* usado para que o navegador pule de modo suave para a seção correspondente ao clicar em um link de navegação do header*/
     scroll-behavior: smooth; 
+    scroll-padding-top: 95px; /* Ajuste para a altura exata do header */
 }
 
 body{
@@ -127,6 +128,7 @@ h3 {
     letter-spacing: 2px;
     color: #7A5C2E;
     margin-bottom: 10px;
+    font-weight: 300;
 }
 
 .titulo-principal-especialidades {
@@ -148,7 +150,7 @@ h3 {
 
 /* CARD BASE */
 .card-especialidade {
-    padding: 70px;
+    padding: 64px;
     min-height: 180px;
     display: flex;
     flex-direction: column;
@@ -164,7 +166,6 @@ h3 {
 }
 
 .card-especialidade p {
-    font-size: 16px;
     line-height: 1.5;
 }
 
@@ -289,6 +290,10 @@ footer .container{
     
 }
 
+.nav-link {
+    padding: 3px 8px;
+}
+
 .quebra-mobile {
     display: none;
 }
@@ -297,8 +302,7 @@ footer .container{
     margin-bottom: 0;
 }
 
-/* botao ancoragem */
-
+/* botao ancoragem - seta*/
 .btn-voltar {
     display: inline-flex;
     align-items: center;
@@ -376,14 +380,40 @@ footer .container{
         gap: 40px;
     }
 
+    #sobre {
+        padding: 40px 0;
+    }
+
     .sobre-row {
         gap: 40px;
         flex-direction: column;
     }
 
+    #especialidades {
+        padding: 50px 0;
+    }
+
+    .titulo-principal-especialidades {
+        font-size: 25px;
+    }
+
+    .titulo-especialidades {
+        margin: 0 auto 40px;
+    }
+
+    .card-especialidade {
+        padding: 32px;
+        gap: 24px;
+    }
+
     .cards-especialidades {
         grid-template-columns: 1fr;
     }
+
+    .card-especialidade h4 {
+        font-size: 26px;
+    }
+    
 
     #contato {
         background: #FFF0D6;
@@ -433,7 +463,29 @@ footer .container{
     #sobre {
         padding: 38px 0;
     }
+
+    #especialidades {
+        padding: 40px 0;
+    }
     
+    .titulo-especialidades {
+        margin: 0 auto 40px;
+    }
+
+    .titulo-principal-especialidades {
+        font-size: 20px;
+    }
+
+    .subtitulo-especialidades {
+        font-size: 14px;
+    }
+
+    
+    .card-especialidade h4 {
+        font-size: 26px;
+        gap: 24px;
+    }
+
     h3 {
         font-size: 24px;
     }
@@ -459,7 +511,7 @@ footer .container{
         height: 70px;
     }
 
-    footer ul {
+    footer .nav-link{
         font-size: 12px;
     }
     
