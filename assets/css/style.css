@@ -1,12 +1,13 @@
-* {
+    * {
     margin: 0;
     padding: 0;
 }
 
 html {
     /* usado para que o navegador pule de modo suave para a seção correspondente ao clicar em um link de navegação do header*/
-    scroll-behavior: smooth; 
-    scroll-padding-top: 95px; /* Ajuste para a altura exata do header */
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+    /* Ajuste para a altura exata do header */
 }
 
 body {
@@ -91,7 +92,8 @@ h1 {
 }
 
 .imagem-banner img,
-.imagem-sobre img, .processo-imagem img {
+.imagem-sobre img,
+.processo-imagem img {
     width: 100%;
     height: auto;
     object-fit: cover;
@@ -147,7 +149,7 @@ h3 {
 }
 
 .descricao-especialidades {
-    color: #5C4520;
+    color: #3E2700;
 }
 
 
@@ -188,7 +190,7 @@ h3 {
 /* CORES */
 
 .card-especialidade.claro {
-    background: #F3E4C8;
+    background: #FFF0D6;
 }
 
 .card-especialidade.medio {
@@ -231,6 +233,77 @@ h3 {
 }
 
 
+/* acompanhamento */
+
+.acompanhamento {
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.d-flex {
+    gap: 80px
+}
+
+.col-texto {
+    max-width: 480px;
+}
+
+.col-texto p {
+    margin: 32px 0
+}
+
+.carrossel-cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; /* Permite rolar */
+  scroll-behavior: smooth; /* Rolagem suave ao clicar no botão */
+  scroll-snap-type: x mandatory; /* Faz o card "parar" no lugar certo */
+  padding: 20px;
+  scrollbar-width: none; /* Esconde a barra no Firefox */
+}
+
+.carrossel-cards::-webkit-scrollbar {
+  display: none; /* Esconde a barra no Chrome */
+}
+
+.card-item {
+  flex: 0 0 300px; /* Não deixa o card encolher, trava em 300px */
+  scroll-snap-align: start; /* Onde o card para ao rolar */
+  padding: 40px;
+  border-radius: 40px;
+  
+}
+
+.cor-claro { 
+    background-color: #FFF0D6; 
+    color: #3E2700; 
+}
+.cor-escuro { 
+    background-color: #003035; 
+    color: #FFF; 
+}
+
+.botoes-carrossel {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+
+
+.btn-scroll {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background-color: #FECC71;
+  cursor: pointer;
+}
+
+.btn-scroll:hover {
+    background: hsla(39, 99%, 72%, 0.48);
+}
+
 /* O Processo */
 
 #processo {
@@ -239,8 +312,6 @@ h3 {
 
 .processo-row {
     display: flex;
-    
-    
 }
 
 .processo-conteudo {
@@ -274,14 +345,14 @@ h3 {
 .numero-processo {
     font-size: 64px;
     font-weight: 700;
-    color: #FFA100;
+    color: #ffa100;
     line-height: 1;
     min-width: 35px;
-    margin-top: 60px;
+    margin-top: 30px;
 }
 
 .texto-processo h4 {
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 700;
     margin-bottom: 12px;
     color: #3E2700;
@@ -291,9 +362,14 @@ h3 {
     margin-bottom: 0;
     color: #3E2700;
     line-height: 170%;
+    text-align: justify;
 }
 
 .processo-imagem img {
+    width: 100%;
+    max-height: 850px;
+    border-radius: 0;
+    object-fit: cover;
     display: block;
 }
 
@@ -336,24 +412,28 @@ h3 {
 
 .row-formulario {
     gap: 0;
-    
 }
 
+
 /* Container do input precisa ser relativo para prender o erro dentro dele */
+
 .row-formulario .col {
     position: relative;
     /* Adicionamos uma margem inferior fixa para o texto de erro não sobrepor o campo de baixo */
-    margin-bottom: 25px; 
+    margin-bottom: 25px;
 }
 
+
 /* Transformamos o feedback de erro em absoluto */
+
 .invalid-feedback {
     position: absolute;
-   
-    bottom: -22px; /* Ajuste esse valor para o texto ficar na distância ideal */
+    bottom: -22px;
+    /* Ajuste esse valor para o texto ficar na distância ideal */
     margin: 0;
     font-size: 12px;
-    white-space: nowrap; /* Evita que o erro quebre em duas linhas e suma */
+    white-space: nowrap;
+    /* Evita que o erro quebre em duas linhas e suma */
 }
 
 .form-control {
@@ -366,7 +446,7 @@ label {
 }
 
 .btn-form:hover {
-    background: hsla(39, 99%, 72%, 0.48)
+    background: hsla(39, 99%, 72%, 0.48);
 }
 
 .botao-enviar {
@@ -413,7 +493,9 @@ footer .container {
     margin-bottom: 0;
 }
 
+
 /* botao ancoragem - seta*/
+
 .btn-voltar {
     display: inline-flex;
     align-items: center;
@@ -421,7 +503,6 @@ footer .container {
     width: 60px;
     height: 60px;
     background-color: rgba(254, 204, 113, 0.24);
-    ;
     border-radius: 50%;
     text-decoration: none;
     color: #333;
@@ -482,41 +563,32 @@ footer .container {
         flex-direction: column-reverse;
         gap: 40px;
     }
-
     #sobre {
         padding: 40px 0;
     }
-
     .sobre-row {
         gap: 40px;
         flex-direction: column;
     }
-
     #especialidades {
         padding: 40px 0 30px 0;
     }
-
     .titulo-principal-especialidades {
         font-size: 25px;
     }
-
     .titulo-especialidades {
         margin: 0 auto 40px;
     }
-
     .card-especialidade {
         padding: 32px;
         gap: 24px;
     }
-
     .cards-especialidades {
         grid-template-columns: 1fr;
     }
-
     .card-especialidade h4 {
         font-size: 26px;
     }
-    
     #contato {
         background: #FFF0D6;
         margin: 10px 0;
@@ -539,7 +611,6 @@ footer .container {
     .row-formulario .col {
         margin-bottom: 16px;
     }
-
     .espacam-margem {
         margin-top: 10px;
     }
@@ -547,7 +618,7 @@ footer .container {
         width: 100%;
         text-align: center;
     }
-
+    
     #processo {
         padding: 30px 0;
     }
@@ -559,158 +630,145 @@ footer .container {
         max-width: 100%;
     }
     .titulo-processo {
-        font-size: 28px;
+        font-size: 25px;
         margin-bottom: 24px;
         text-align: center;
     }
     .texto-introducao {
         margin-bottom: 32px;
-    }
-    .numero-processo {
-        font-size: 42px;
-        min-width: 35px;
-        margin-top: 12px;
+        text-align: center;
     }
     .texto-processo h4 {
-        font-size: 22px;
+        font-size: 20px;
+    }
+    .numero-processo {
+        font-size: 32px;
+        min-width: 35px;
+        margin-top: 8px;
     }
     .item-processo {
         gap: 16px;
         align-items: center;
     }
     footer .container {
-        margin-top:  40px;
+        margin-top: 40px;
     }
     .texto-footer {
         text-align: center;
     }
-
     .quebra-mobile {
         display: block;
-       
     }
     .footer-espacamento {
         margin-bottom: 16px;
     }
 }
-
-@media (max-width: 320px) {
-    .navbar-brand img {
-        width: 100px;
-        height: auto;
+    @media (max-width: 320px) {
+        .navbar-brand img {
+            width: 100px;
+            height: auto;
+        }
+        .container-fluid {
+            padding: 0 14px;
+        }
+        .banner {
+            margin: 32px 0;
+        }
+        h1 {
+            font-size: 17px;
+        }
+        #sobre {
+            padding: 38px 0;
+        }
+        #especialidades {
+            padding: 30px 0;
+        }
+        .titulo-especialidades {
+            margin: 0 auto 40px;
+        }
+        .titulo-principal-especialidades {
+            font-size: 20px;
+        }
+        .subtitulo-especialidades {
+            font-size: 14px;
+        }
+        .card-especialidade h4 {
+            font-size: 26px;
+            gap: 24px;
+        }
+        h3 {
+            font-size: 20px;
+        }
+        label {
+            margin-bottom: 12px;
+        }
+        .contato-virtual {
+            margin-top: 25px;
+        }
+        .row-formulario .col {
+            margin-bottom: 8px;
+        }
+        .row-contato {
+            padding: 40px 0;
+            gap: 25px;
+        }
+        .botao-enviar {
+            justify-content: center;
+        }
+        .img-footer img {
+            width: 56px;
+            height: 70px;
+        }
+        footer .nav-link {
+            font-size: 12px;
+        }
+        .quebra-mobile {
+            display: block;
+        }
+        .nav-footer .navbar-nav {
+            gap: 20px;
+        }
+        .texto-footer p {
+            font-size: 12px;
+            text-align: center;
+        }
+        
+        .titulo-processo {
+            font-size: 20px;
+            line-height: 130%;
+            text-align: center;
+        }
+        #processo {
+            padding: 30px 0;
+        }
+        .texto-introducao {
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+        .lista-processo {
+            gap: 28px;
+        }
+        .item-processo {
+            gap: 12px;
+        }
+        .numero-processo {
+            font-size: 32px;
+            min-width: 24px;
+            margin-top: 5px;
+        }
+        .texto-processo h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            line-height: 130%;
+        }
+        .texto-processo p {
+            font-size: 13px;
+            line-height: 160%;
+        }
+        .processo-imagem img {
+            border-radius: 24px;
+        }
+        #contato {
+            margin: 0;
+        }
     }
-    .container-fluid {
-        padding: 0 14px;
-    }
-    .banner {
-        margin: 32px 0;
-    }
-    h1 {
-        font-size: 17px;
-    }
-    #sobre {
-        padding: 38px 0;
-    }
-
-    #especialidades {
-        padding: 30px 0;
-    }
-    
-    .titulo-especialidades {
-        margin: 0 auto 40px;
-    }
-
-    .titulo-principal-especialidades {
-        font-size: 20px;
-    }
-
-    .subtitulo-especialidades {
-        font-size: 14px;
-    }
-
-    
-    .card-especialidade h4 {
-        font-size: 26px;
-        gap: 24px;
-    }
-
-    h3 {
-        font-size: 20px;
-    }
-
-    label {
-        margin-bottom: 12px;
-    }
-    .contato-virtual {
-        margin-top: 25px;
-    }
-
-    .row-formulario .col {
-        margin-bottom: 8px;
-    }
-    .row-contato {
-        padding: 40px 0;
-        gap: 25px;
-    }
-    .botao-enviar {
-        justify-content: center;
-    }
-    
-    .img-footer img {
-        width: 56px;
-        height: 70px;
-    }
-
-    footer .nav-link{
-        font-size: 12px;
-    }
-    .quebra-mobile {
-        display: block;
-    }
-    .nav-footer .navbar-nav {
-        gap: 20px;
-    }
-    .texto-footer p {
-        font-size: 12px;
-        text-align: center;
-    }
-    .titulo-processo {
-        font-size: 20px;
-        line-height: 130%;
-        text-align: center;
-    }
-    
-    #processo {
-        padding: 30px 0;
-    }
-    .texto-introducao {
-        font-size: 14px;
-        margin-bottom: 28px;
-    }
-    .lista-processo {
-        gap: 28px;
-    }
-    .item-processo {
-        gap: 12px;
-    }
-    .numero-processo {
-        font-size: 32px;
-        min-width: 24px;
-        margin-top: 6px;
-    }
-    .texto-processo h4 {
-        font-size: 18px;
-        margin-bottom: 8px;
-        line-height: 130%;
-    }
-    .texto-processo p {
-        font-size: 13px;
-        line-height: 160%;
-    }
-    .processo-imagem img {
-        border-radius: 24px;
-    }
-    #contato {
-        margin: 0;
-    }
-}

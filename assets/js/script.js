@@ -40,3 +40,13 @@ function mensagemUsuario() {
     window.open(url, "_blank");
 }
     
+function rolarDireita() {
+  const carrossel = document.getElementById('carrossel');
+  // rola o tamanho de um card (300px) + o gap (20px)
+  carrossel.scrollLeft += 320;
+}
+
+function rolarEsquerda() {
+  const carrossel = document.getElementById('carrossel');
+  carrossel.scrollLeft -= 320;
+}
