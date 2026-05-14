@@ -3,13 +3,12 @@ function mensagemUsuario() {
     const nomeInput = document.getElementById("nome");
     const motivoInput = document.getElementById("motivo");
     
-    // Resetamos o estado de erro antes de validar novamente
+    // Reseta o estado de erro antes de validar novamente
     nomeInput.classList.remove('is-invalid');
     motivoInput.classList.remove('is-invalid');
 
     let erro = false;
 
-    // Validação individual
     if (nomeInput.value.trim() === "") {
         nomeInput.classList.add('is-invalid');
         erro = true;
@@ -20,7 +19,7 @@ function mensagemUsuario() {
         erro = true;
     }
 
-    // Se houver erro, paramos aqui
+    // Se houver erro, para aqui
     if (erro) return;
 
     // Se estiver tudo ok, prossegue com o envio
