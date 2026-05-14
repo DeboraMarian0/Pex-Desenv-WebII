@@ -145,7 +145,7 @@ h3 {
 }
 
 .descricao-especialidades {
-    color: #5C4520;
+    color: #3E2700;
 }
 
 
@@ -187,7 +187,7 @@ h3 {
 /* CORES */
 
 .card-especialidade.claro {
-    background: #F3E4C8;
+    background: #FFF0D6;
 }
 
 .card-especialidade.medio {
@@ -236,6 +236,102 @@ h3 {
     padding: 80px 0;
 }
 
+.acompanhamento-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 90px;
+}
+
+.acompanhamento-texto {
+    max-width: 430px;
+}
+
+.titulo-acompanhamento {
+    font-size: 22px;
+    line-height: 140%;
+    color: #3E2700;
+    margin-bottom: 28px;
+    font-weight: 700;
+}
+
+.descricao-acompanhamento {
+    line-height: 170%;
+    margin-bottom: 40px;
+    color: #3E2700;
+    text-align: justify;
+}
+
+.setas-acompanhamento {
+    display: flex;
+    gap: 16px;
+}
+
+.seta-card {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.seta-esquerda {
+    background: #F3E4C8;
+}
+
+.seta-direita {
+    background: #FECC71;
+}
+
+.seta-card:hover {
+    transform: scale(1.05);
+}
+
+.cards-acompanhamento {
+    display: flex;
+    gap: 24px;
+}
+
+.card-acompanhamento {
+    width: 240px;
+    min-height: 260px;
+    padding: 36px 28px;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.card-acompanhamento h4 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 130%;
+    margin-bottom: 32px;
+}
+
+.card-acompanhamento p {
+    font-size: 14px;
+    line-height: 170%;
+    margin-bottom: 0;
+}
+
+.card-claro {
+    background: #FFF0D6;
+    border: 1px solid #FECC71;
+}
+
+.card-escuro {
+    background: #00373E;
+}
+
+.card-escuro h4,
+.card-escuro p {
+    color: #FFF0D6;
+}
+
 .processo-row {
     display: flex;
     align-items: stretch;
@@ -273,14 +369,14 @@ h3 {
 .numero-processo {
     font-size: 64px;
     font-weight: 700;
-    color: #FFA100;
+    color: #ffa100;
     line-height: 1;
     min-width: 35px;
-    margin-top: 60px;
+    margin-top: 30px;
 }
 
 .texto-processo h4 {
-    font-size: 22px;
+    font-size: 28px;
     font-weight: 700;
     margin-bottom: 12px;
     color: #3E2700;
@@ -290,14 +386,14 @@ h3 {
     margin-bottom: 0;
     color: #3E2700;
     line-height: 170%;
+    text-align: justify;
 }
 
 .processo-imagem img {
     width: 100%;
-    height: 100%;
+    max-height: 850px;
     border-radius: 0;
     object-fit: cover;
-    display: block;
 }
 
 
@@ -405,7 +501,6 @@ footer .container {
     width: 60px;
     height: 60px;
     background-color: rgba(254, 204, 113, 0.24);
-    ;
     border-radius: 50%;
     text-decoration: none;
     color: #333;
@@ -495,6 +590,25 @@ footer .container {
         width: 100%;
         text-align: center;
     }
+    .acompanhamento-layout {
+        flex-direction: column;
+        gap: 40px;
+        margin-bottom: 80px;
+    }
+    .acompanhamento-texto {
+        max-width: 100%;
+    }
+    .cards-acompanhamento {
+        flex-direction: column;
+        width: 100%;
+    }
+    .card-acompanhamento {
+        width: 100%;
+        min-height: auto;
+    }
+    .titulo-acompanhamento {
+        font-size: 26px;
+    }
     .processo-row {
         flex-direction: column-reverse;
         gap: 40px;
@@ -510,12 +624,9 @@ footer .container {
         margin-bottom: 32px;
     }
     .numero-processo {
-        font-size: 42px;
+        font-size: 32px;
         min-width: 35px;
-        margin-top: 12px;
-    }
-    .texto-processo h4 {
-        font-size: 22px;
+        margin-top: 8px;
     }
     .item-processo {
         gap: 16px;
@@ -571,6 +682,34 @@ footer .container {
         font-size: 12px;
         text-align: center;
     }
+    .titulo-acompanhamento {
+        font-size: 24px;
+        line-height: 130%;
+    }
+    .descricao-acompanhamento {
+        font-size: 14px;
+        line-height: 160%;
+    }
+    .cards-acompanhamento {
+        gap: 20px;
+    }
+    .card-acompanhamento {
+        padding: 32px 24px;
+        border-radius: 28px;
+    }
+    .card-acompanhamento h4 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    .card-acompanhamento p {
+        font-size: 14px;
+        line-height: 160%;
+    }
+    .seta-card {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
     .titulo-processo {
         font-size: 26px;
         line-height: 130%;
@@ -588,7 +727,7 @@ footer .container {
     .numero-processo {
         font-size: 32px;
         min-width: 24px;
-        margin-top: 6px;
+        margin-top: 5px;
     }
     .texto-processo h4 {
         font-size: 18px;
