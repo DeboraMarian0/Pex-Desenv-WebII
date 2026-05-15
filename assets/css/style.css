@@ -671,6 +671,9 @@ footer .container {
     .texto-footer {
         text-align: center;
     }
+    .nav-link {
+        font-size: 12px;
+    }
     .quebra-mobile {
         display: block;
     }
