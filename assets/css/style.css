@@ -243,6 +243,7 @@ h3 {
 .d-flex {
     gap: 180px;
     margin-bottom: 80px;
+    padding-top: 36px;
 }
 
 .col-texto {
