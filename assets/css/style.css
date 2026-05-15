@@ -241,11 +241,12 @@ h3 {
 }
 
 .d-flex {
-    gap: 80px
+    gap: 180px;
+    margin-bottom: 80px;
 }
 
 .col-texto {
-    max-width: 480px;
+    max-width: 508px;
 }
 
 .col-texto p {
@@ -274,6 +275,10 @@ h3 {
   
 }
 
+.card-item h3{
+    font-size: 24px;
+}
+
 .cor-claro { 
     background-color: #FFF0D6; 
     color: #3E2700; 
@@ -288,8 +293,6 @@ h3 {
   gap: 15px;
   margin-top: 30px;
 }
-
-
 
 .btn-scroll {
   width: 50px;
@@ -307,7 +310,7 @@ h3 {
 /* O Processo */
 
 #processo {
-    padding: 80px 0;
+    margin: 80px 0;
 }
 
 .processo-row {
@@ -493,9 +496,7 @@ footer .container {
     margin-bottom: 0;
 }
 
-
 /* botao ancoragem - seta*/
-
 .btn-voltar {
     display: inline-flex;
     align-items: center;
@@ -589,6 +590,9 @@ footer .container {
     .card-especialidade h4 {
         font-size: 26px;
     }
+    .processo-conteudo {
+        padding-bottom: 25px;
+    }
     #contato {
         background: #FFF0D6;
         margin: 10px 0;
@@ -618,9 +622,20 @@ footer .container {
         width: 100%;
         text-align: center;
     }
-    
+    .d-flex {
+        flex-direction: column;
+        align-items: normal !important;
+        gap: 2px;
+        margin-bottom: 40px;
+    }
+    .col-texto h3{
+        font-size: 25px;
+    }
+    .botoes-carrossel {
+        justify-content: center;
+    }
     #processo {
-        padding: 30px 0;
+        margin: 18px 0;
     }
     .processo-row {
         flex-direction: column-reverse;
@@ -663,112 +678,118 @@ footer .container {
         margin-bottom: 16px;
     }
 }
-    @media (max-width: 320px) {
-        .navbar-brand img {
-            width: 100px;
-            height: auto;
-        }
-        .container-fluid {
-            padding: 0 14px;
-        }
-        .banner {
-            margin: 32px 0;
-        }
-        h1 {
-            font-size: 17px;
-        }
-        #sobre {
-            padding: 38px 0;
-        }
-        #especialidades {
-            padding: 30px 0;
-        }
-        .titulo-especialidades {
-            margin: 0 auto 40px;
-        }
-        .titulo-principal-especialidades {
-            font-size: 20px;
-        }
-        .subtitulo-especialidades {
-            font-size: 14px;
-        }
-        .card-especialidade h4 {
-            font-size: 26px;
-            gap: 24px;
-        }
-        h3 {
-            font-size: 20px;
-        }
-        label {
-            margin-bottom: 12px;
-        }
-        .contato-virtual {
-            margin-top: 25px;
-        }
-        .row-formulario .col {
-            margin-bottom: 8px;
-        }
-        .row-contato {
-            padding: 40px 0;
-            gap: 25px;
-        }
-        .botao-enviar {
-            justify-content: center;
-        }
-        .img-footer img {
-            width: 56px;
-            height: 70px;
-        }
-        footer .nav-link {
-            font-size: 12px;
-        }
-        .quebra-mobile {
-            display: block;
-        }
-        .nav-footer .navbar-nav {
-            gap: 20px;
-        }
-        .texto-footer p {
-            font-size: 12px;
-            text-align: center;
-        }
-        
-        .titulo-processo {
-            font-size: 20px;
-            line-height: 130%;
-            text-align: center;
-        }
-        #processo {
-            padding: 30px 0;
-        }
-        .texto-introducao {
-            font-size: 14px;
-            margin-bottom: 28px;
-        }
-        .lista-processo {
-            gap: 28px;
-        }
-        .item-processo {
-            gap: 12px;
-        }
-        .numero-processo {
-            font-size: 32px;
-            min-width: 24px;
-            margin-top: 5px;
-        }
-        .texto-processo h4 {
-            font-size: 18px;
-            margin-bottom: 8px;
-            line-height: 130%;
-        }
-        .texto-processo p {
-            font-size: 13px;
-            line-height: 160%;
-        }
-        .processo-imagem img {
-            border-radius: 24px;
-        }
-        #contato {
-            margin: 0;
-        }
+@media (max-width: 320px) {
+    .navbar-brand img {
+        width: 100px;
+        height: auto;
     }
+    .container-fluid {
+        padding: 0 14px;
+    }
+    .banner {
+        margin: 32px 0;
+    }
+    h1 {
+        font-size: 17px;
+    }
+    #sobre {
+        padding: 38px 0;
+    }
+    #especialidades {
+        padding: 30px 0;
+    }
+    .titulo-especialidades {
+        margin: 0 auto 40px;
+    }
+    .titulo-principal-especialidades {
+        font-size: 20px;
+    }
+    .subtitulo-especialidades {
+        font-size: 14px;
+    }
+    .card-especialidade h4 {
+        font-size: 26px;
+        gap: 24px;
+    }
+    h3 {
+        font-size: 20px;
+    }
+    label {
+        margin-bottom: 12px;
+    }
+    .contato-virtual {
+        margin-top: 25px;
+    }
+    .row-formulario .col {
+        margin-bottom: 8px;
+    }
+    .row-contato {
+        padding: 40px 0;
+        gap: 25px;
+    }
+    .botao-enviar {
+        justify-content: center;
+    }
+    .d-flex {
+        display: flex;
+        flex-direction: column;
+        align-items: normal !important;
+        gap: 20px;
+    }  
+    .titulo-processo {
+        font-size: 20px;
+        line-height: 130%;
+        text-align: center;
+    }
+
+    #processo {
+        margin: 30px 0;
+    }
+    .texto-introducao {
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+    .lista-processo {
+        gap: 28px;
+    }
+    .item-processo {
+        gap: 12px;
+    }
+    .numero-processo {
+        font-size: 32px;
+        min-width: 24px;
+        margin-top: 5px;
+    }
+    .texto-processo h4 {
+        font-size: 18px;
+        margin-bottom: 8px;
+        line-height: 130%;
+    }
+    .texto-processo p {
+        font-size: 13px;
+        line-height: 160%;
+    }
+    .processo-imagem img {
+        border-radius: 24px;
+    }
+    #contato {
+        margin: 0;
+    }
+    .img-footer img {
+        width: 56px;
+        height: 70px;
+    }
+    footer .nav-link {
+        font-size: 12px;
+    }
+    .quebra-mobile {
+        display: block;
+    }
+    .nav-footer .navbar-nav {
+        gap: 20px;
+    }
+    .texto-footer p {
+        font-size: 12px;
+        text-align: center;
+    }
+}
